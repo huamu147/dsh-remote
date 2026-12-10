@@ -1,0 +1,44 @@
+import 'package:flutter/material.dart';
+import 'dart:io';
+
+void main() {
+  if (Platform.isIOS) {
+    // iOS specific initialization
+  }
+  runApp(const DshRemoteApp());
+}
+
+class DshRemoteApp extends StatelessWidget {
+  const DshRemoteApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'DSH Remote',
+      debugShowCheckedModeBanner: false,
+      theme: ThemeData(
+        colorSchemeSeed: const Color(0xFF6750A4),
+        useMaterial3: true,
+      ),
+      home: const MainScreen(),
+    );
+  }
+}
+
+class MainScreen extends StatefulWidget {
+  const MainScreen({super.key});
+
+  @override
+  State<MainScreen> createState() => _MainScreenState();
+}
+
+class _MainScreenState extends State<MainScreen> {
+  @override
+  Widget build(BuildContext context) {
+    return const Scaffold(
+      body: Center(
+        child: Text('DSH Remote'),
+      ),
+    );
+  }
+}

@@ -1,0 +1,27 @@
+name: dsh_remote
+description: DSH 远程设备连接共享工具 - iOS 扫码连接电脑，对话任务同步
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mobile_scanner: ^5.1.1
+  web_socket_channel: ^2.4.0
+  provider: ^6.1.2
+  shared_preferences: ^2.2.2
+  google_fonts: ^6.2.1
+  flutter_secure_storage: ^9.0.0
+  connectivity_plus: ^6.0.1
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
