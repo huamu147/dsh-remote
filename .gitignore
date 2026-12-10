@@ -35,3 +35,6 @@ Thumbs.db
 # Generated
 *.g.dart
 *.freezed.dart
+
+# GitHub Actions (added via API)
+.github/workflows/
